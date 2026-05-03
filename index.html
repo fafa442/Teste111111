@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags essenciais para responsividade e charset -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JR Burguer - Cardápio Digital</title>
+    <!-- Link para o arquivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte do Google Fonts para tipografia moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============ HEADER / BANNER ============ -->
+    <header class="banner">
+        <div class="banner-content">
+            <!-- Logo com ícone de fogo -->
+            <h1 class="logo">
+                <span class="logo-jr">JR</span>
+                <span class="logo-burguer">BURGUER</span>
+                <span class="logo-fire">🔥</span>
+            </h1>
+            <!-- Subtítulo destacando a brasa -->
+            <p class="tagline">
+                <span class="fire-icon">🔥</span>
+                Todos os hambúrgueres são assados na brasa
+                <span class="fire-icon">🔥</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- ============ SEÇÃO DE PRODUTOS ============ -->
+    <main class="container">
+        <h2 class="section-title">NOSSO CARDÁPIO</h2>
+        
+        <!-- Grid de produtos - cada card é um hambúrguer -->
+        <div class="products-grid" id="productsGrid">
+            <!-- Os cards serão gerados pelo JavaScript -->
+        </div>
+    </main>
+
+    <!-- ============ BOTÃO FIXO DO CARRINHO ============ -->
+    <button class="cart-button" id="cartButton" onclick="toggleCart()">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- ============ OVERLAY DO CARRINHO (FUNDO ESCURO) ============ -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- ============ PAINEL LATERAL DO CARRINHO ============ -->
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>🛒 Meu Pedido</h3>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        
+        <!-- Lista de itens do carrinho -->
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Seu carrinho está vazio</p>
+        </div>
+        
+        <!-- Rodapé do carrinho com total e botão -->
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price" id="totalPrice">R$ 0,00</span>
+            </div>
+            <button class="whatsapp-btn" id="whatsappBtn" onclick="sendOrder()">
+                <span>📱</span> Finalizar pedido via WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer class="footer">
+        <p>© 2025 JR Burguer - Todos os direitos reservados</p>
+        <p class="footer-phone">📱 (42) 99951-3216</p>
+    </footer>
+
+    <!-- ============ JAVASCRIPT ============ -->
+    <script src="script.js"></script>
+</body>
+</html>
